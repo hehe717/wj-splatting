@@ -1,0 +1,41 @@
+# 논문 원문 PDF (1.6GB) — paper/fetch.py 로 언제든 재생성
+paper/**/*
+
+# 실험 산출물
+experiments/**/*
+
+# reports
+reports/**/*
+
+
+wj-private/
+__pycache__/
+
+# Claude Code 로컬 설정 / 스킬 작업 스크래치
+.claude/settings.local.json
+.claude/skills/*-workspace/
+
+# Python
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# ML 산출물 (experiments/ 밖으로 새는 경우 대비)
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.safetensors
+*.log
+
+# 에디터 / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local applications
+.tools/
